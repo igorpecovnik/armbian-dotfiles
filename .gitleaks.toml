@@ -1,0 +1,9 @@
+# Written by armbian-dotfiles: it replaces changes to this file.
+# The default gitleaks rules, without the public key fields of git.
+[extend]
+useDefault = true
+
+[[allowlists]]
+description = "Public key fields of git"
+regexTarget = "line"
+regexes = ['''(?i)^\s*signingkey\s*=''']

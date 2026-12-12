@@ -1,0 +1,18 @@
+# This is Git's per-user configuration file.
+[user]
+	name = Your Name
+	email = you@example.com
+# Please adapt and uncomment the following lines:
+	#signingkey = YOUR_GPG_KEY_ID
+[commit]
+	#gpgSign = true
+[gpg]
+	program = gpg
+[credential "https://github.com"]
+	helper = 
+	helper = !/usr/bin/gh auth git-credential
+[credential "https://gist.github.com"]
+	helper = 
+	helper = !/usr/bin/gh auth git-credential
+[push]
+	autoSetupRemote = true
